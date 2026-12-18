@@ -1,0 +1,7 @@
+id,timestamp,source,category,state
+E-01,2026-06-01T10:00:00Z,endpoint,suspicious-script,contained
+E-02,2026-06-02T10:00:00Z,endpoint,malware,reviewed
+M-01,2026-06-01T10:00:00Z,email,impersonation,new
+M-02,2026-06-03T10:00:00Z,email,spam,resolved
+M-02,2026-06-03T10:00:00Z,email,spam,resolved
+M-03,2026-07-01T10:00:00Z,email,phishing,unknown
